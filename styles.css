@@ -230,7 +230,7 @@ button, input, select { font-family: inherit; }
 .hero-bg-art {
   position: absolute;
   inset: 0;
-  background: url("assets/hero/phrolova_splash.png") center/cover no-repeat;
+  background: url("assets/hero/phrolova_splash.webp") center/cover no-repeat;
   opacity: 0.11;
   filter: blur(2px) saturate(1.1);
   pointer-events: none;

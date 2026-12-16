@@ -51,7 +51,7 @@ window.FN_DATA = {
       date: "2025-06-21",
       category: "起源经典",
       featured: true,
-      cover: "assets/videos/origin_akaoni.jpg",
+      cover: "assets/videos/origin_akaoni.webp",
       url: "https://www.bilibili.com/video/BV1iqNCzyEBz/",
       altUrl: "https://www.youtube.com/watch?v=sQxr298C9FU",
       desc: "“弗糯糯”一梗的圣地巡礼！00:56 处右下角魔性 Q 弹形象成为全网表情包起点，附带 YouTube 原版直达链接。"
@@ -64,7 +64,7 @@ window.FN_DATA = {
       author: "赤鬼 akaoni",
       date: "2025-06-20",
       category: "起源经典",
-      cover: "assets/videos/origin_akaoni.jpg",
+      cover: "assets/videos/origin_akaoni.webp",
       url: "https://www.youtube.com/watch?v=sQxr298C9FU",
       desc: "灰机 Wiki《梗/弗糯糯》官方注脚来源原视频，各种各样的反转(*'ω'*)。"
     },
@@ -77,7 +77,7 @@ window.FN_DATA = {
       date: "2025-07-26",
       category: "官方与联动",
       featured: true,
-      cover: "assets/gallery/off_03_beyond.jpg",
+      cover: "assets/gallery/off_03_beyond.webp",
       url: "https://www.bilibili.com/video/BV1H5b9zyEuG/",
       desc: "迷失的灵魂，请尽情地重生吧。中/日/英/韩四语角色印象曲，理解弗洛洛灵魂必听神曲。"
     },
@@ -90,7 +90,7 @@ window.FN_DATA = {
       date: "2026-11-15",
       category: "日常小剧场",
       featured: true,
-      cover: "assets/stickers/official_chibi.jpg",
+      cover: "assets/stickers/official_chibi.webp",
       url: "https://www.bilibili.com/video/BV1d3sj6KEqY/",
       desc: "神秘鸣潮小剧场热门连载！记录软糯弗糯糯“跟老己对着干”“售卖衣服买零食”的爆笑生态日常。"
     },
@@ -102,7 +102,7 @@ window.FN_DATA = {
       author: "B站二创合集",
       date: "2026-10-22",
       category: "软糯治愈",
-      cover: "assets/gallery/off_10_cubie.jpg",
+      cover: "assets/gallery/off_10_cubie.webp",
       url: "https://www.bilibili.com/video/BV1zbnm6nEEc/",
       desc: "圆滚滚肥嘟嘟治愈系糯糯系列！烤火、吃红薯、挂树上、随便 rua 的高甜短片。"
     },
@@ -114,7 +114,7 @@ window.FN_DATA = {
       author: "B站暖心二创",
       date: "2025-08-02",
       category: "软糯治愈",
-      cover: "assets/gallery/off_04_ticket.jpg",
+      cover: "assets/gallery/off_04_ticket.webp",
       url: "https://www.bilibili.com/video/BV163h8zLEB9/",
       desc: "2.5 剧情刀麻之后无数漂泊者的电子止痛药，希望弗洛洛永远能在彼岸被温柔以待。"
     },
@@ -126,7 +126,7 @@ window.FN_DATA = {
       author: "MomentNever",
       date: "2025-12-09",
       category: "MMD与动画",
-      cover: "assets/gallery/off_01_melody.jpg",
+      cover: "assets/gallery/off_01_melody.webp",
       url: "https://www.bilibili.com/video/BV1TMmnBsEd6/",
       desc: "弗洛洛洛洛洛洛洛洛洛！超元气高帧率 3D 动作舞蹈 MMD（模型：鸣潮/白泽）。"
     },
@@ -138,7 +138,7 @@ window.FN_DATA = {
       author: "知更鸟",
       date: "2026-02-10",
       category: "MMD与动画",
-      cover: "assets/gallery/off_02_violin.jpg",
+      cover: "assets/gallery/off_02_violin.webp",
       url: "https://www.bilibili.com/video/BV19dFXzREE6/",
       desc: "“我从来都觉得开演唱会很开心。”Blender 自制 3D 二创动画，还有同系列卖萌/点头彩蛋。"
     },
@@ -150,7 +150,7 @@ window.FN_DATA = {
       author: "Swssi",
       date: "2025-08-10",
       category: "MMD与动画",
-      cover: "assets/gallery/off_05_dino.jpg",
+      cover: "assets/gallery/off_05_dino.webp",
       url: "https://www.bilibili.com/video/BV1tu8uzAELm/",
       desc: "气质绝美的高质感优雅向 MMD，展现弗洛洛冷艳迷人的指挥家风采。"
     },
@@ -162,7 +162,7 @@ window.FN_DATA = {
       author: "了不起天分的Nova（哈基奈切片）",
       date: "2026-05-30",
       category: "官方与联动",
-      cover: "assets/stickers/chibi_01_6968261.jpg",
+      cover: "assets/stickers/chibi_01_6968261.webp",
       url: "https://www.bilibili.com/video/BV1PLVV6mEKh/",
       desc: "二创双巨头菲比啾比 × 弗糯糯梦幻同台，直播间三吨漂泊者在线听歌名场面。"
     },
@@ -174,7 +174,7 @@ window.FN_DATA = {
       author: "B站整活UP",
       date: "2025-10-29",
       category: "日常小剧场",
-      cover: "assets/gallery/off_06_farewell.jpg",
+      cover: "assets/gallery/off_06_farewell.webp",
       url: "https://www.bilibili.com/video/BV1HMyUB7EyE/",
       desc: "原创分镜与台词整活小剧场，搞笑与“最弗幻想”齐飞。"
     },
@@ -186,7 +186,7 @@ window.FN_DATA = {
       author: "B站二创UP",
       date: "2026-08-02",
       category: "日常小剧场",
-      cover: "assets/stickers/chibi_12_7389204.jpg",
+      cover: "assets/stickers/chibi_12_7389204.webp",
       url: "https://www.bilibili.com/video/BV1eK3D6hESX/",
       desc: "敢捉弄软糯糯就要吃糯糯一招！可爱又解压的短剧整活。"
     },
@@ -198,7 +198,7 @@ window.FN_DATA = {
       author: "吃草de桀",
       date: "2025-06-14",
       category: "软糯治愈",
-      cover: "assets/gallery/off_08_comic.jpg",
+      cover: "assets/gallery/off_08_comic.webp",
       url: "https://www.bilibili.com/video/BV1dxM2z8Evf/",
       desc: "早期发掘弗洛洛反差萌的经典二创，见证冷面反派向团宠糯糯进化的瞬间。"
     },
@@ -210,7 +210,7 @@ window.FN_DATA = {
       author: "新手村村长_B站",
       date: "2025-07-31",
       category: "表情包合集",
-      cover: "assets/stickers/sticker_01_seal.gif",
+      cover: "assets/stickers/sticker_01_seal.webp",
       url: "https://www.bilibili.com/video/BV1dJ8yzGEyg/",
       desc: "一网打尽官方与热门社区弗洛洛表情包展示合集。"
     },
@@ -246,7 +246,7 @@ window.FN_DATA = {
       author: "飞过海机",
       date: "2026-02-26",
       category: "表情包合集",
-      cover: "assets/stickers/sticker_02_violin.gif",
+      cover: "assets/stickers/sticker_02_violin.webp",
       url: "https://www.bilibili.com/video/BV1pHA6z3E2J/",
       desc: "酸到五官皱成一团的小小弗宝！吃酸表情包展示视频。"
     },
@@ -258,7 +258,7 @@ window.FN_DATA = {
       author: "飞过海机",
       date: "2026-03-16",
       category: "表情包合集",
-      cover: "assets/stickers/chibi_02_6855004.jpg",
+      cover: "assets/stickers/chibi_02_6855004.webp",
       url: "https://www.bilibili.com/video/BV1Waw7zGEPR/",
       desc: "小小弗学坏了系列表情包展示，评论区与呜哇小站同步收录。"
     },
@@ -270,7 +270,7 @@ window.FN_DATA = {
       author: "切离 / 主播乃琳Queen",
       date: "2026-01-07",
       category: "官方与联动",
-      cover: "assets/gallery/off_09_secret.jpg",
+      cover: "assets/gallery/off_09_secret.webp",
       url: "https://www.bilibili.com/video/BV19QqMBgEN2/",
       desc: "深度共情弗洛洛人物细节，顺带串烧《花事未了》《Wonderful U》等神级二创反应。"
     },
@@ -282,7 +282,7 @@ window.FN_DATA = {
       author: "B站二创神作（NGA 推荐）",
       date: "2026-05-21",
       category: "官方与联动",
-      cover: "assets/stickers/chibi_03_6791484.jpg",
+      cover: "assets/stickers/chibi_03_6791484.webp",
       url: "https://b23.tv/6Ajw9cA",
       desc: "NGA 鸣潮版块热议神作！原本主线毫无交集的菲比与弗糯糯，在二创里一步步成了最好的朋友。"
     }
@@ -294,7 +294,7 @@ window.FN_DATA = {
       title: "笑颜红裙 · 弗洛洛半身肖像",
       artist: "jinghrushjun1",
       category: "画师同人",
-      src: "assets/fanart/fanart_01_7413222.jpg",
+      src: "assets/fanart/fanart_01_7413222.webp",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=7413222",
       tags: ["Pixiv", "红裙", "笑颜", "双麻花辫"]
     },
@@ -303,7 +303,7 @@ window.FN_DATA = {
       title: "彼岸花与黑白梦境",
       artist: "jinghrushjun1",
       category: "画师同人",
-      src: "assets/fanart/fanart_02_7413218.jpg",
+      src: "assets/fanart/fanart_02_7413218.webp",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=7413218",
       tags: ["Pixiv", "彼岸花", "黑白氛围", "唯美"]
     },
@@ -312,7 +312,7 @@ window.FN_DATA = {
       title: "落花纯白裙装 · 弗洛洛",
       artist: "chise8708131",
       category: "画师同人",
-      src: "assets/fanart/fanart_03_7411305.jpg",
+      src: "assets/fanart/fanart_03_7411305.webp",
       sourceUrl: "https://x.com/chise8708131/status/2132048698771427362",
       tags: ["X / Twitter", "白裙", "花瓣", "彼岸花"]
     },
@@ -321,7 +321,7 @@ window.FN_DATA = {
       title: "泪光与提琴 · 彼岸独奏",
       artist: "SyarialB89259",
       category: "画师同人",
-      src: "assets/fanart/fanart_05_7409378.jpg",
+      src: "assets/fanart/fanart_05_7409378.webp",
       sourceUrl: "https://x.com/SyarialB89259/status/2121999150082625901",
       tags: ["X / Twitter", "小提琴", "情感张力", "彼岸花"]
     },
@@ -330,7 +330,7 @@ window.FN_DATA = {
       title: "学院风私服 · 背书包的弗洛洛",
       artist: "jourming",
       category: "画师同人",
-      src: "assets/fanart/fanart_07_7409128.jpg",
+      src: "assets/fanart/fanart_07_7409128.webp",
       sourceUrl: "https://www.bilibili.com/opus/1281209540646273048",
       tags: ["B站动态", "私服", "学院风", "日常"]
     },
@@ -339,7 +339,7 @@ window.FN_DATA = {
       title: "花瓣飘落的街景与指挥家",
       artist: "qurami",
       category: "画师同人",
-      src: "assets/fanart/fanart_08_7406787.jpg",
+      src: "assets/fanart/fanart_08_7406787.webp",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=7406787",
       tags: ["Pixiv", "街景", "红裙", "落花"]
     },
@@ -348,7 +348,7 @@ window.FN_DATA = {
       title: "常服提琴手 · 弗洛洛",
       artist: "kerno",
       category: "画师同人",
-      src: "assets/fanart/fanart_09_7402928.jpg",
+      src: "assets/fanart/fanart_09_7402928.webp",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=7402928",
       tags: ["韩网同人", "小提琴", "西装常服"]
     },
@@ -357,7 +357,7 @@ window.FN_DATA = {
       title: "灰卫衣战术风格 · IF 弗洛洛",
       artist: "river_lin",
       category: "画师同人",
-      src: "assets/fanart/fanart_04_7410077.jpg",
+      src: "assets/fanart/fanart_04_7410077.webp",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=7410077",
       tags: ["Pixiv", "IF设定", "现代卫衣", "酷飒"]
     },
@@ -366,7 +366,7 @@ window.FN_DATA = {
       title: "白裙彼岸花 · 弗洛洛全身立绘同人",
       artist: "xuchuan",
       category: "画师同人",
-      src: "assets/fanart/fanart_11_7399441.jpg",
+      src: "assets/fanart/fanart_11_7399441.webp",
       sourceUrl: "https://x.com/xuchuan25/status/2130987431541473532",
       tags: ["X / Twitter", "白裙", "红花", "立绘风"]
     },
@@ -375,7 +375,7 @@ window.FN_DATA = {
       title: "彼岸唯一一抹颜色（官方特邀贺图）",
       artist: "Dino（鸣潮官方约稿）",
       category: "官方插画",
-      src: "assets/gallery/off_05_dino.jpg",
+      src: "assets/gallery/off_05_dino.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["官方4K", "Dino", "彼岸", "壁纸"]
     },
@@ -384,7 +384,7 @@ window.FN_DATA = {
       title: "生命不灭的轻歌 · 版本视觉海报",
       artist: "库洛游戏 Kuro Games",
       category: "官方插画",
-      src: "assets/gallery/off_01_melody.jpg",
+      src: "assets/gallery/off_01_melody.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["官方壁纸", "2.5版本", "横版"]
     },
@@ -393,7 +393,7 @@ window.FN_DATA = {
       title: "往日余音 · 协奏曲",
       artist: "库洛游戏 Kuro Games",
       category: "官方插画",
-      src: "assets/gallery/off_02_violin.jpg",
+      src: "assets/gallery/off_02_violin.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["官方CG", "小提琴", "故事"]
     },
@@ -402,7 +402,7 @@ window.FN_DATA = {
       title: "彼岸的安魂曲 · EP 视觉",
       artist: "库洛游戏 Kuro Games",
       category: "官方插画",
-      src: "assets/gallery/off_03_beyond.jpg",
+      src: "assets/gallery/off_03_beyond.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["先约电台", "官方插画"]
     },
@@ -411,7 +411,7 @@ window.FN_DATA = {
       title: "VIP票根与未能送出的期许",
       artist: "库洛游戏 Kuro Games",
       category: "官方插画",
-      src: "assets/gallery/off_04_ticket.jpg",
+      src: "assets/gallery/off_04_ticket.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["剧情纪念", "泪目", "官方插画"]
     },
@@ -420,7 +420,7 @@ window.FN_DATA = {
       title: "不再日落 · 角色宣传画",
       artist: "库洛游戏 Kuro Games",
       category: "官方插画",
-      src: "assets/gallery/off_06_farewell.jpg",
+      src: "assets/gallery/off_06_farewell.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["PV视觉", "官方壁纸"]
     },
@@ -429,7 +429,7 @@ window.FN_DATA = {
       title: "官方四格漫画 · 请给我签名！",
       artist: "純粋な不純物（鸣潮官方漫画）",
       category: "四格漫画与设定",
-      src: "assets/gallery/off_08_comic.jpg",
+      src: "assets/gallery/off_08_comic.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["四格漫画", "搞笑日常", "官方"]
     },
@@ -438,7 +438,7 @@ window.FN_DATA = {
       title: "弗洛洛官方角色三视图设定稿",
       artist: "库洛游戏美术组",
       category: "四格漫画与设定",
-      src: "assets/gallery/off_07_sheet.jpg",
+      src: "assets/gallery/off_07_sheet.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["设定集", "绘画参考", "三视图"]
     },
@@ -447,7 +447,7 @@ window.FN_DATA = {
       title: "Secret Tunes 音乐企划视觉",
       artist: "库洛游戏 Kuro Games",
       category: "四格漫画与设定",
-      src: "assets/gallery/off_09_secret.jpg",
+      src: "assets/gallery/off_09_secret.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["竖版海报", "音乐企划"]
     },
@@ -456,7 +456,7 @@ window.FN_DATA = {
       title: "团子锦标赛 · Cubie Derby 活动图",
       artist: "库洛游戏 Kuro Games",
       category: "四格漫画与设定",
-      src: "assets/gallery/off_10_cubie.jpg",
+      src: "assets/gallery/off_10_cubie.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["团子", "Q版活动", "可爱"]
     },
@@ -465,7 +465,7 @@ window.FN_DATA = {
       title: "PV 幕后分镜手稿",
       artist: "库洛游戏开发组",
       category: "四格漫画与设定",
-      src: "assets/gallery/off_12_sketch1.jpg",
+      src: "assets/gallery/off_12_sketch1.webp",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery",
       tags: ["开发手稿", "幕后花絮"]
     }
@@ -477,7 +477,7 @@ window.FN_DATA = {
       title: "海豹拍手 · 软糯糯",
       tag: "官方动图 GIF",
       type: "gif",
-      src: "assets/stickers/sticker_01_seal.gif",
+      src: "assets/stickers/sticker_01_seal.webp",
       caption: "糯糯来咯~",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery"
     },
@@ -486,7 +486,7 @@ window.FN_DATA = {
       title: "优雅拉小提琴",
       tag: "官方动图 GIF",
       type: "gif",
-      src: "assets/stickers/sticker_02_violin.gif",
+      src: "assets/stickers/sticker_02_violin.webp",
       caption: "听我拉一曲",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery"
     },
@@ -513,7 +513,7 @@ window.FN_DATA = {
       title: "官方 Q 版软糯贺图",
       tag: "官方 Q 版",
       type: "chibi",
-      src: "assets/stickers/official_chibi.jpg",
+      src: "assets/stickers/official_chibi.webp",
       caption: "软软糯糯小弗宝",
       sourceUrl: "https://wutheringwaves.wiki.gg/wiki/Phrolova/Gallery"
     },
@@ -522,7 +522,7 @@ window.FN_DATA = {
       title: "魔女帽糯糯与小黑猫",
       tag: "二创 Q 版",
       type: "chibi",
-      src: "assets/stickers/chibi_12_7389204.jpg",
+      src: "assets/stickers/chibi_12_7389204.webp",
       caption: "抱猫猫的糯糯 (画师: bolian)",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=7389204"
     },
@@ -531,7 +531,7 @@ window.FN_DATA = {
       title: "菲比啾比 × 弗糯糯四人同框",
       tag: "菲比联动",
       type: "phoebe",
-      src: "assets/stickers/chibi_01_6968261.jpg",
+      src: "assets/stickers/chibi_01_6968261.webp",
       caption: "和菲比啾比贴贴 (画师: sw_haze)",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=6968261"
     },
@@ -540,7 +540,7 @@ window.FN_DATA = {
       title: "肩上迷你小糯糯与菲比",
       tag: "菲比联动",
       type: "phoebe",
-      src: "assets/stickers/chibi_02_6855004.jpg",
+      src: "assets/stickers/chibi_02_6855004.webp",
       caption: "巴掌大的小糯糯 (画师: qiweiyan)",
       sourceUrl: "https://safebooru.org/index.php?page=post&s=view&id=6855004"
     },
@@ -549,7 +549,7 @@ window.FN_DATA = {
       title: "残星团子与全员方块萌化",
       tag: "团子方块",
       type: "chibi",
-      src: "assets/stickers/chibi_05_6740017.jpg",
+      src: "assets/stickers/chibi_05_6740017.webp",
       caption: "方块糯糯上线 (+_+)",
       sourceUrl: "https://x.com/Wuthering_Waves/status/2052689978556035245"
     },
@@ -558,7 +558,7 @@ window.FN_DATA = {
       title: "周年全员 Q 版大集合（寻找糯糯！）",
       tag: "官方 Q 版",
       type: "chibi",
-      src: "assets/stickers/chibi_03_6791484.jpg",
+      src: "assets/stickers/chibi_03_6791484.webp",
       caption: "你能一眼找到糯糯在哪吗？",
       sourceUrl: "https://x.com/Wuthering_Waves/status/2058125789154140298"
     },
@@ -567,7 +567,7 @@ window.FN_DATA = {
       title: "动物化毛绒全员（含弗糯糯&菲比）",
       tag: "菲比联动",
       type: "phoebe",
-      src: "assets/stickers/chibi_10_6547843.jpg",
+      src: "assets/stickers/chibi_10_6547843.webp",
       caption: "毛茸茸糯糯 (画师: dog-san)",
       sourceUrl: "https://x.com/gouhou_dog/status/2031705283228237914"
     }

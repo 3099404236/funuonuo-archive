@@ -332,9 +332,9 @@
 
     const wrap = $("#videoPlayerWrap");
     if (v.bvid) {
-      wrap.innerHTML = `<iframe class="player-frame" src="https://player.bilibili.com/player.html?bvid=${encodeURIComponent(v.bvid)}&high_quality=1&danmaku=0" allowfullscreen allow="autoplay; fullscreen"></iframe>`;
+      wrap.innerHTML = `<iframe class="player-frame" src="https://player.bilibili.com/player.html?bvid=${encodeURIComponent(v.bvid)}&page=1&high_quality=1&danmaku=0" scrolling="no" frameborder="no" framespacing="0" referrerpolicy="no-referrer" allowfullscreen="true" allow="autoplay; fullscreen"></iframe>`;
     } else if (v.ytId) {
-      wrap.innerHTML = `<iframe class="player-frame" src="https://www.youtube.com/embed/${encodeURIComponent(v.ytId)}" allowfullscreen allow="autoplay; fullscreen"></iframe>`;
+      wrap.innerHTML = `<iframe class="player-frame" src="https://www.youtube.com/embed/${encodeURIComponent(v.ytId)}" frameborder="0" allowfullscreen allow="autoplay; fullscreen"></iframe>`;
     } else {
       wrap.innerHTML = `
         <div style="padding:36px 20px; text-align:center; background:var(--bg-soft); border-radius:14px;">
@@ -538,11 +538,11 @@
     const sel = $("#memeBgSelect");
     const choices = [
       ...window.FN_DATA.stickers.map((s) => ({ label: `【表情】${s.title}`, src: s.src })),
-      { label: "【起源】赤鬼《反转世界》名场面", src: "assets/videos/origin_akaoni.jpg" },
-      { label: "【立绘】弗洛洛全身立绘", src: "assets/hero/phrolova_sprite.png" }
+      { label: "【起源】赤鬼《反转世界》名场面", src: "assets/videos/origin_akaoni.webp" },
+      { label: "【立绘】弗洛洛全身立绘", src: "assets/hero/phrolova_sprite.webp" }
     ];
     sel.innerHTML = choices.map((c) => `<option value="${escapeAttr(c.src)}">${escapeHtml(c.label)}</option>`).join("");
-    sel.value = "assets/stickers/official_chibi.jpg";
+    sel.value = "assets/stickers/official_chibi.webp";
 
     $("#memePresets").innerHTML = MEME_PRESETS.map((p, i) => `
       <button type="button" class="mini-btn" data-preset="${i}">${escapeHtml(p[0])}</button>
@@ -733,7 +733,7 @@
         author,
         date: new Date().toISOString().slice(0, 10),
         category: "软糯治愈",
-        cover: "assets/stickers/official_chibi.jpg",
+        cover: "assets/stickers/official_chibi.webp",
         url,
         desc: "由你手动收录的弗糯糯精选视频！"
       };
