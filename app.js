@@ -332,7 +332,7 @@
 
     const wrap = $("#videoPlayerWrap");
     if (v.bvid) {
-      wrap.innerHTML = `<iframe class="player-frame" src="https://player.bilibili.com/player.html?bvid=${encodeURIComponent(v.bvid)}&page=1&high_quality=1&danmaku=0" scrolling="no" frameborder="no" framespacing="0" referrerpolicy="no-referrer" allowfullscreen="true" allow="autoplay; fullscreen"></iframe>`;
+      wrap.innerHTML = `<iframe class="player-frame" src="https://player.bilibili.com/player.html?isOutside=true&bvid=${encodeURIComponent(v.bvid)}&p=1&high_quality=1&danmaku=0&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" allow="autoplay; fullscreen; encrypted-media"></iframe>`;
     } else if (v.ytId) {
       wrap.innerHTML = `<iframe class="player-frame" src="https://www.youtube.com/embed/${encodeURIComponent(v.ytId)}" frameborder="0" allowfullscreen allow="autoplay; fullscreen"></iframe>`;
     } else {
