@@ -1513,3 +1513,75 @@ button, input, select { font-family: inherit; }
   .float-sticker.top-left { left: 6px; }
   .float-sticker.bottom-right { right: 6px; }
 }
+
+/* ================= 视频区「加载更多」 ================= */
+.load-more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 26px;
+}
+
+.load-more-wrap .btn[hidden] { display: none; }
+
+/* ================= 手机端适配修复 ================= */
+/* 1. 防止网格子元素被内容撑宽（配字生成器、收录表单溢出的根因） */
+.meme-studio > *,
+.submit-panel > *,
+.form-grid-2 > *,
+.field { min-width: 0; }
+
+.field input,
+.field select { width: 100%; max-width: 100%; }
+
+@media (max-width: 960px) {
+  .meme-studio,
+  .submit-panel { grid-template-columns: minmax(0, 1fr); padding: 18px; }
+
+  /* 2. 手机端导航：原来直接隐藏了，改为可横向滑动的一排 */
+  .navbar { padding-bottom: 6px; }
+  .nav-inner { flex-wrap: wrap; height: auto; padding-top: 8px; row-gap: 6px; }
+  .nav-links {
+    display: flex;
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { flex-shrink: 0; padding: 6px 11px; font-size: 0.84rem; }
+}
+
+@media (max-width: 600px) {
+  /* 3. 顶栏：品牌名太长把「主题切换」按钮挤出屏幕 */
+  .brand-sub { display: none; }
+  .brand { flex: 1 1 0; min-width: 0; }
+  .brand > span:last-child { min-width: 0; overflow: hidden; }
+  .brand-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .icon-btn { padding: 7px 10px; font-size: 0.78rem; white-space: nowrap; }
+
+  .form-grid-2 { grid-template-columns: minmax(0, 1fr); }
+
+  /* 4. 页面太长（视频区 1.2 万 px、表情区近 1 万 px）：表情包改两列 */
+  .sticker-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+
+  /* 5. 输入框字号 ≥16px，避免 iPhone 点进输入框时页面自动放大 */
+  .field input, .field select, .search-box input { font-size: 16px; }
+
+  /* 6. 切换按钮触控区域太小（30px） */
+  .mode-tab { padding: 8px 12px; }
+
+  /* 7. 右下角看板娘缩小一点，少挡内容 */
+  .mascot-btn { width: 52px; height: 52px; }
+  .corner-mascot { right: 12px; bottom: 12px; }
+}
+
+/* 8. 跳锚点时标题不被吸顶导航挡住 */
+html { scroll-padding-top: 80px; }
+
+/* 9. 系统开了「减少动态效果」时关掉漂浮动画 */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .float-sticker { animation: none; }
+  #petalCanvas { display: none; }
+}

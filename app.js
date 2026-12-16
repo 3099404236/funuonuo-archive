@@ -10,11 +10,32 @@
     custom: "fn_archive_custom_items_v1"
   };
 
+  // localStorage 可能被禁用（隐私模式）或数据损坏：读写都不能让整页脚本崩掉
+  const store = {
+    get(key) {
+      try { return localStorage.getItem(key); } catch (e) { return null; }
+    },
+    set(key, value) {
+      try { localStorage.setItem(key, value); } catch (e) { /* 存不了就算了，页面照常用 */ }
+    },
+    getList(key) {
+      try {
+        const v = JSON.parse(localStorage.getItem(key) || "[]");
+        return Array.isArray(v) ? v : [];
+      } catch (e) {
+        return [];
+      }
+    }
+  };
+
+  const VIDEO_PAGE_SIZE = window.matchMedia("(max-width: 600px)").matches ? 6 : 12;
+
   const state = {
-    theme: localStorage.getItem(STORAGE_KEYS.theme) || "mochi",
-    ruaCount: parseInt(localStorage.getItem(STORAGE_KEYS.rua) || "0", 10),
-    favs: JSON.parse(localStorage.getItem(STORAGE_KEYS.favs) || "[]"),
-    customItems: JSON.parse(localStorage.getItem(STORAGE_KEYS.custom) || "[]"),
+    theme: store.get(STORAGE_KEYS.theme) || "mochi",
+    ruaCount: parseInt(store.get(STORAGE_KEYS.rua) || "0", 10) || 0,
+    favs: store.getList(STORAGE_KEYS.favs),
+    customItems: store.getList(STORAGE_KEYS.custom),
+    videoLimit: VIDEO_PAGE_SIZE,
     videoCat: "全部",
     videoQuery: "",
     artCat: "全部",
@@ -42,7 +63,7 @@
   function applyTheme(t) {
     state.theme = t;
     document.documentElement.setAttribute("data-theme", t);
-    localStorage.setItem(STORAGE_KEYS.theme, t);
+    store.set(STORAGE_KEYS.theme, t);
     $("#themeToggleBtn").textContent = t === "mochi" ? "🌙 彼岸夜曲" : "🍡 软糯白昼";
   }
 
@@ -55,6 +76,10 @@
   // ---------- Falling Spider-Lily Petals ----------
   function initPetals() {
     const canvas = $("#petalCanvas");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      canvas.style.display = "none";
+      return;
+    }
     const ctx = canvas.getContext("2d");
     let w, h;
     const resize = () => {
@@ -105,7 +130,7 @@
   let mascotTimer = null;
   function triggerRua(fromMascot = false) {
     state.ruaCount += 1;
-    localStorage.setItem(STORAGE_KEYS.rua, String(state.ruaCount));
+    store.set(STORAGE_KEYS.rua, String(state.ruaCount));
     $("#ruaCount").textContent = state.ruaCount;
 
     const sprite = $("#heroSprite");
@@ -170,7 +195,7 @@
       state.favs.unshift(item);
       showToast(`已收藏「${item.title}」♥`);
     }
-    localStorage.setItem(STORAGE_KEYS.favs, JSON.stringify(state.favs));
+    store.set(STORAGE_KEYS.favs, JSON.stringify(state.favs));
     updateStats();
     renderVideos();
     renderArts();
@@ -198,7 +223,7 @@
         btn.addEventListener("click", () => {
           const id = btn.getAttribute("data-remove-fav");
           state.favs = state.favs.filter((x) => x.id !== id);
-          localStorage.setItem(STORAGE_KEYS.favs, JSON.stringify(state.favs));
+          store.set(STORAGE_KEYS.favs, JSON.stringify(state.favs));
           updateStats();
           renderVideos();
           renderArts();
@@ -317,6 +342,7 @@
 
   $("#jumpFatVideosBtn")?.addEventListener("click", () => {
     state.videoCat = "肥糯糯专区";
+    state.videoLimit = VIDEO_PAGE_SIZE;
     renderVideoFilters();
     renderVideos();
     $("#videos").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -333,6 +359,7 @@
     $$("#videoFilters .chip").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.videoCat = btn.getAttribute("data-vcat");
+        state.videoLimit = VIDEO_PAGE_SIZE;
         renderVideoFilters();
         renderVideos();
       });
@@ -350,10 +377,14 @@
     const grid = $("#videoGrid");
     if (!list.length) {
       grid.innerHTML = `<p style="color:var(--text-muted); grid-column:1/-1; text-align:center; padding:32px;">没有搜到匹配的弗糯糯视频，换个关键词试试吧～</p>`;
+      updateVideoMore(0, 0);
       return;
     }
 
-    grid.innerHTML = list.map((v) => {
+    const shown = list.slice(0, state.videoLimit);
+    updateVideoMore(shown.length, list.length);
+
+    grid.innerHTML = shown.map((v) => {
       const saved = isFav(v.id);
       const badgeText = v.bvid ? v.bvid : (v.ytId ? "YouTube" : "外链直达");
       return `
@@ -407,6 +438,19 @@
     });
   }
 
+  function updateVideoMore(shownCount, total) {
+    const btn = $("#videoMoreBtn");
+    if (!btn) return;
+    const rest = total - shownCount;
+    btn.hidden = rest <= 0;
+    btn.textContent = `加载更多视频（还有 ${rest} 部）`;
+  }
+
+  $("#videoMoreBtn")?.addEventListener("click", () => {
+    state.videoLimit += VIDEO_PAGE_SIZE;
+    renderVideos();
+  });
+
   function openVideoPlayer(v) {
     $("#videoModalTitle").textContent = v.title;
     $("#videoModalMeta").textContent = `作者：${v.author || "未知"} · 分类：${v.category}${v.bvid ? " · " + v.bvid : ""}`;
@@ -435,6 +479,7 @@
   $("#closeVideoModal").addEventListener("click", closeVideoModal);
   $("#videoSearch").addEventListener("input", (e) => {
     state.videoQuery = e.target.value;
+    state.videoLimit = VIDEO_PAGE_SIZE;
     renderVideos();
   });
 
@@ -666,7 +711,7 @@
         a.click();
         showToast("已导出高清弗糯糯表情包 PNG 🎉");
       } catch (err) {
-        showToast("请在本地服务器模式下导出（当前浏览器限制本地文件导出）");
+        showToast("导出失败：请通过网址打开本页再导出（直接双击本地 HTML 文件时浏览器会禁止导出）");
       }
     });
 
@@ -783,7 +828,7 @@
       btn.addEventListener("click", () => {
         const id = btn.getAttribute("data-del-custom");
         state.customItems = state.customItems.filter((x) => x.id !== id);
-        localStorage.setItem(STORAGE_KEYS.custom, JSON.stringify(state.customItems));
+        store.set(STORAGE_KEYS.custom, JSON.stringify(state.customItems));
         updateStats();
         renderCustomList();
         renderVideos();
@@ -845,7 +890,7 @@
     }
 
     state.customItems.unshift(item);
-    localStorage.setItem(STORAGE_KEYS.custom, JSON.stringify(state.customItems));
+    store.set(STORAGE_KEYS.custom, JSON.stringify(state.customItems));
     e.target.reset();
     updateStats();
     renderCustomList();
