@@ -22,12 +22,12 @@
       </a>
 
       <nav class="nav-links" aria-label="主导航">
+        <a href="#fat-zone">🍡 肥糯糯专区</a>
         <a href="#origin">梗起源</a>
         <a href="#videos">视频精选</a>
         <a href="#gallery">同人画廊</a>
         <a href="#stickers">表情包库</a>
         <a href="#portals">全网宝库</a>
-        <a href="#submit">投稿收藏</a>
       </nav>
 
       <div class="nav-actions">
@@ -53,8 +53,8 @@
         </p>
 
         <div class="hero-cta-row">
-          <a class="btn btn-primary" href="#videos">🎬 刷全网精选视频</a>
-          <a class="btn btn-soft" href="#stickers">😂 拿表情包 &amp; 配字器</a>
+          <a class="btn btn-primary" href="#fat-zone">🍡 看胖胖肥糯糯</a>
+          <a class="btn btn-soft" href="#videos">🎬 刷全网精选视频</a>
           <button class="btn btn-rua" id="ruaHeroBtn" type="button">
             ✨ Rua 一下糯糯 (<span id="ruaCount">0</span>)
           </button>
@@ -81,20 +81,43 @@
       </div>
 
       <div class="hero-visual">
-        <div class="hero-frame">
-          <img id="heroSprite" class="hero-sprite" src="assets/hero/phrolova_sprite.webp" alt="弗洛洛立绘" />
-          <div class="float-sticker top-left" id="floatSticker1" title="点我换一句糯糯语录">
-            <img src="assets/stickers/sticker_04_dance.gif" alt="弗洛洛转圈动图" />
+        <div class="hero-frame hero-frame-fat" id="heroFrame">
+          <div class="mode-switch-pill" role="tablist" aria-label="切换肥糯糯或原立绘">
+            <button type="button" class="mode-tab active" id="heroModeFat">🍡 胖胖肥糯糯</button>
+            <button type="button" class="mode-tab" id="heroModeSlim">🌺 原版弗洛洛</button>
           </div>
-          <div class="float-sticker bottom-right" id="floatSticker2" title="点我投喂糯糯">
-            <img src="assets/stickers/sticker_03_food.gif" alt="弗洛洛干饭动图" />
+          <img id="heroSprite" class="hero-sprite hero-sprite-plush" src="assets/fat/fat_belly_plush.webp" alt="胖胖大肚毛绒肥糯糯" />
+          <div class="float-sticker top-left" id="floatSticker1" title="恐龙睡衣肥糯糯 · 点我换语录">
+            <img src="assets/fat/fat_dino_plush.webp" alt="恐龙睡衣肥糯糯动图" />
+          </div>
+          <div class="float-sticker bottom-right" id="floatSticker2" title="肥糯糯与菲比啾比 · 点我投喂">
+            <img src="assets/fat/fat_phoebe_plush.webp" alt="肥糯糯与菲比啾比毛绒玩偶" />
           </div>
           <div class="quote-bubble">
             <span>💬</span>
-            <span id="heroQuoteText">糯糯来咯！(・∀・) 彼岸花今天也要软软糯糯~</span>
+            <span id="heroQuoteText">糯糯胖得起不来了！快 rua 一下 Q 弹小肚子~</span>
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Featured Section: 肥糯糯 / 胖弗专区 -->
+  <section class="section section-alt" id="fat-zone">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">CHONKY FUNUONUO · 肥嘟嘟本体专区</span>
+          <h2 class="section-title">🍡 胖胖肥糯糯 · 为什么越二创越圆滚滚？</h2>
+          <p class="section-desc">从 2.7 剧情和抽卡“死亡俯视圆脸”，到赤鬼 Q 弹造型，再到全网爆火的「毛绒大肚胖弗」玩偶与《肥王争霸赛》《胡闹摆摊》二创——这才是大家记忆里胖嘟嘟、肚肚超 Q 弹的真·肥糯糯！</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary" id="jumpFatVideosBtn">🎬 只看肥糯糯视频</button>
+          <a class="btn btn-soft" href="#memeStudio">🛠️ 去给肥糯糯配字</a>
+        </div>
+      </div>
+
+      <div class="fat-showcase-grid" id="fatShowcaseGrid"></div>
     </div>
   </section>
 
@@ -225,11 +248,11 @@
           <div class="form-grid-2">
             <div class="field">
               <label for="memeTopText">顶部配字</label>
-              <input id="memeTopText" type="text" value="弗糯糯出击！" maxlength="24" />
+              <input id="memeTopText" type="text" value="糯糯胖得起不来了" maxlength="24" />
             </div>
             <div class="field">
               <label for="memeBottomText">底部配字</label>
-              <input id="memeBottomText" type="text" value="快给我做蜜饼" maxlength="24" />
+              <input id="memeBottomText" type="text" value="小肚子太Q弹了！" maxlength="24" />
             </div>
           </div>
 
@@ -399,9 +422,9 @@
 
   <!-- Floating Corner Mascot -->
   <div class="corner-mascot">
-    <div class="mascot-toast" id="mascotToast">点我 Rua 一下糯糯~</div>
-    <button class="mascot-btn" id="mascotBtn" type="button" title="点击互动 · 听一句弗糯糯语录">
-      <img src="assets/stickers/sticker_01_seal.webp" alt="弗糯糯看板娘" />
+    <div class="mascot-toast" id="mascotToast">点我 Rua 一下肥糯糯肚肚~</div>
+    <button class="mascot-btn" id="mascotBtn" type="button" title="点击互动 · 听一句肥糯糯语录">
+      <img src="assets/fat/fat_belly_plush.webp" alt="肥糯糯看板娘" />
     </button>
   </div>
 

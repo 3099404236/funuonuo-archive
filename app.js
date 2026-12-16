@@ -237,12 +237,94 @@
   renderTimeline();
 
   // Origin watch buttons
-  const openOriginVideo = () => openVideoPlayer(window.FN_DATA.videos[0]);
+  const openOriginVideo = () => {
+    const v = window.FN_DATA.videos.find((x) => x.id === "v-origin-bili") || window.FN_DATA.videos[0];
+    if (v) openVideoPlayer(v);
+  };
   $("#watchOriginBtn").addEventListener("click", openOriginVideo);
   $("#originPlayTrigger").addEventListener("click", openOriginVideo);
 
+  // ---------- Hero Fat/Slim Mode Toggle ----------
+  function setHeroMode(mode) {
+    const sprite = $("#heroSprite");
+    const fatBtn = $("#heroModeFat");
+    const slimBtn = $("#heroModeSlim");
+    if (mode === "fat") {
+      sprite.src = "assets/fat/fat_belly_plush.webp";
+      sprite.alt = "胖胖大肚毛绒肥糯糯";
+      sprite.classList.add("hero-sprite-plush");
+      fatBtn.classList.add("active");
+      slimBtn.classList.remove("active");
+      $("#heroQuoteText").textContent = "糯糯胖得起不来了！快 rua 一下 Q 弹小肚子~";
+    } else {
+      sprite.src = "assets/hero/phrolova_sprite.webp";
+      sprite.alt = "原版弗洛洛立绘";
+      sprite.classList.remove("hero-sprite-plush");
+      slimBtn.classList.add("active");
+      fatBtn.classList.remove("active");
+      $("#heroQuoteText").textContent = "“不如坐下来，听我把这首完整的曲子演奏完成。”";
+    }
+  }
+  $("#heroModeFat")?.addEventListener("click", () => { setHeroMode("fat"); showToast("已切换成圆滚滚「胖胖肥糯糯」🍡"); });
+  $("#heroModeSlim")?.addEventListener("click", () => { setHeroMode("slim"); showToast("已切换回高冷「原版弗洛洛」🌺"); });
+
+  // ---------- Featured Fat Nuonuo Showcase ----------
+  function renderFatShowcase() {
+    const grid = $("#fatShowcaseGrid");
+    if (!grid || !window.FN_DATA.fatShowcase) return;
+    grid.innerHTML = window.FN_DATA.fatShowcase.map((f) => `
+      <article class="fat-card">
+        <div class="fat-media" data-fat-preview="${escapeAttr(f.id)}">
+          <img src="${escapeAttr(f.src)}" alt="${escapeAttr(f.title)}" loading="lazy" />
+          <span class="gif-pill">${escapeHtml(f.badge)}</span>
+        </div>
+        <div class="fat-card-body">
+          <h3>${escapeHtml(f.title)}</h3>
+          <p>${escapeHtml(f.desc)}</p>
+          <div class="card-actions" style="margin-top:6px; padding-top:8px;">
+            <a class="mini-btn primary" href="${escapeAttr(f.src)}" download>⬇ 保存</a>
+            <button type="button" class="mini-btn" data-fat-meme="${escapeAttr(f.src)}">去配字</button>
+            <a class="mini-btn" href="${escapeAttr(f.sourceUrl)}" target="_blank" rel="noopener" style="margin-left:auto;">原出处 ↗</a>
+          </div>
+        </div>
+      </article>
+    `).join("");
+
+    grid.querySelectorAll("[data-fat-preview]").forEach((el) => {
+      el.addEventListener("click", () => {
+        const f = window.FN_DATA.fatShowcase.find((x) => x.id === el.getAttribute("data-fat-preview"));
+        if (!f) return;
+        $("#lightboxTitle").textContent = f.title;
+        $("#lightboxImg").src = f.src;
+        $("#lightboxArtist").textContent = f.desc;
+        $("#lightboxTags").innerHTML = `<span class="mini-tag">#${escapeHtml(f.badge)}</span><span class="mini-tag">#肥糯糯</span>`;
+        $("#lbDownloadBtn").href = f.src;
+        $("#lbSourceBtn").href = f.sourceUrl;
+        $("#lightboxModal").classList.add("open");
+      });
+    });
+
+    grid.querySelectorAll("[data-fat-meme]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        $("#memeBgSelect").value = btn.getAttribute("data-fat-meme");
+        drawMeme();
+        $("#memeStudio").scrollIntoView({ behavior: "smooth", block: "center" });
+        showToast("已带入肥糯糯底图，快配字整活吧 🍡");
+      });
+    });
+  }
+  renderFatShowcase();
+
+  $("#jumpFatVideosBtn")?.addEventListener("click", () => {
+    state.videoCat = "肥糯糯专区";
+    renderVideoFilters();
+    renderVideos();
+    $("#videos").scrollIntoView({ behavior: "smooth", block: "start" });
+    showToast("已筛选「肥糯糯专区」全部 9 部精选视频 🎬");
+  });
+
   // ---------- Section 2: Videos ----------
-  const VIDEO_CATS = ["全部", "起源经典", "软糯治愈", "日常小剧场", "MMD与动画", "表情包合集", "官方与联动"];
+  const VIDEO_CATS = ["全部", "肥糯糯专区", "起源经典", "软糯治愈", "日常小剧场", "MMD与动画", "表情包合集", "官方与联动"];
 
   function renderVideoFilters() {
     $("#videoFilters").innerHTML = VIDEO_CATS.map((c) => `
@@ -445,7 +527,7 @@
   });
 
   // ---------- Section 4: Stickers & Meme Studio ----------
-  const STICKER_CATS = ["全部", "官方动图 GIF", "Q版二创", "菲比联动"];
+  const STICKER_CATS = ["全部", "肥糯糯本体", "官方动图 GIF", "Q版二创", "菲比联动"];
 
   function renderStickerFilters() {
     $("#stickerFilters").innerHTML = STICKER_CATS.map((c) => `
@@ -463,6 +545,7 @@
   function renderStickers() {
     const list = window.FN_DATA.stickers.filter((s) => {
       if (state.stickerCat === "全部") return true;
+      if (state.stickerCat === "肥糯糯本体") return s.type === "fat";
       if (state.stickerCat === "官方动图 GIF") return s.type === "gif";
       if (state.stickerCat === "Q版二创") return s.type === "chibi";
       if (state.stickerCat === "菲比联动") return s.type === "phoebe";
@@ -525,12 +608,13 @@
 
   // ---------- Meme Caption Maker ----------
   const MEME_PRESETS = [
+    ["糯糯胖得起不来了", "小肚子太Q弹了！"],
+    ["把硬币交上来！", "煎饼炒饭给你做好的"],
+    ["肥王争霸赛冠军", "吃播再胖三斤"],
     ["弗糯糯出击！", "快给我做蜜饼"],
     ["就跟老己对着干", "今天也要软糯糯"],
     ["菲比啾比别跑", "烤串帽子是我的"],
-    ["忘记一只糯糯", "需要多久？永远不会！"],
-    ["表面残星指挥家", "背地里干饭小团子"],
-    ["已老实 求放过", "求求别刀糯糯了"]
+    ["忘记一只糯糯", "需要多久？永远不会！"]
   ];
 
   let memeImgCache = {};
@@ -542,7 +626,7 @@
       { label: "【立绘】弗洛洛全身立绘", src: "assets/hero/phrolova_sprite.webp" }
     ];
     sel.innerHTML = choices.map((c) => `<option value="${escapeAttr(c.src)}">${escapeHtml(c.label)}</option>`).join("");
-    sel.value = "assets/stickers/official_chibi.webp";
+    sel.value = "assets/fat/fat_belly_plush.webp";
 
     $("#memePresets").innerHTML = MEME_PRESETS.map((p, i) => `
       <button type="button" class="mini-btn" data-preset="${i}">${escapeHtml(p[0])}</button>

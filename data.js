@@ -3,15 +3,67 @@
 
 window.FN_DATA = {
   quotes: [
+    "糯糯胖得起不来了！快 rua 一下 Q 弹小肚子~",
+    "肥糯糯：把你们的硬币交上来，煎饼炒饭给你做好的！",
+    "小肚子太 Q 弹了，不许说糯糯发福了！",
+    "肥王争霸赛冠军驾到！今天也要吃播胖三斤~",
     "糯糯来咯！(・∀・) 彼岸花今天也要软软糯糯~",
     "别走别走，我给你做蜜饼！",
     "弗糯糯：今天也要跟老己对着干！",
     "菲比啾比，快把烤串帽子还给糯糯！",
-    "表面高冷残星会指挥家，背地里软糯Q弹小团子。",
     "💔 忘记一只糯糯要多久？答案是：永远不会！",
-    "“不如坐下来，听糯糯把这首完整的曲子演奏完成。”",
-    "Rua 一下糯糯，今天抽卡不歪！",
-    "超爱吃酸的弗宝已上线，请投喂小零食~"
+    "Rua 一下肥糯糯肚肚，今天抽卡不歪！"
+  ],
+
+  fatShowcase: [
+    {
+      id: "fat-belly",
+      title: "毛绒露肚皮 · 经典大肚肥糯糯",
+      badge: "动图 · 镇馆之宝",
+      src: "assets/fat/fat_belly_plush.webp",
+      desc: "全网最出圈的圆滚滚玉桂狗露肚皮 T 恤毛绒肥糯糯！肚肚圆到根本起不来，Q 弹到让人疯狂想 rua。",
+      sourceUrl: "https://www.bilibili.com/video/BV1zbnm6nEEc/"
+    },
+    {
+      id: "fat-dino",
+      title: "恐龙连体睡衣 · 胖嘟嘟肥糯糯",
+      badge: "动图 · 萌度爆表",
+      src: "assets/fat/fat_dino_plush.webp",
+      desc: "套上蓝色小恐龙睡衣的肥糯糯玩偶，走路一摇一摆，圆脸配呆萌垂眼瞬间治愈一整天。",
+      sourceUrl: "https://www.bilibili.com/video/BV1mJum6TEXt/"
+    },
+    {
+      id: "fat-phoebe",
+      title: "肥糯糯 × 菲比啾比 · 毛绒双璧贴贴",
+      badge: "动图 · 经典联动",
+      src: "assets/fat/fat_phoebe_plush.webp",
+      desc: "大肚子肥糯糯和菲比啾比毛绒玩偶同框互动名场面，“俩人交情就差在主线里认识一下了”。",
+      sourceUrl: "https://www.bilibili.com/video/BV1ZHpg67EcA/"
+    },
+    {
+      id: "fat-five",
+      title: "二创表情包五巨头名梗图",
+      badge: "社区热梗",
+      src: "assets/fat/fat_five_legends.webp",
+      desc: "「你也许不认识上面这五个，但你一定认识下面这五个」——圆脸宽脸弗糯糯与菲比、大傻椿、Doro 齐名！",
+      sourceUrl: "https://www.ptt.cc/bbs/C_Chat/M.1788314522.A.94D.html"
+    },
+    {
+      id: "fat-cake",
+      title: "肥糯糯 × 菲比 × 小爱团子 · 蛋糕派对",
+      badge: "牛肝er 二创",
+      src: "assets/fat/fat_cake_trio.webp",
+      desc: "B 站百万播放二创作者牛肝er 镜头下的二头身肥糯糯与菲比、小爱团子一起围着大蛋糕干饭！",
+      sourceUrl: "https://www.bilibili.com/video/BV1A4JF6WE3N/"
+    },
+    {
+      id: "fat-round-27",
+      title: "官方圆脸考据 · 2.7 剧情 & 战斗死亡角度",
+      badge: "肥化源头考据",
+      src: "assets/fat/fat_round_face_27.webp",
+      desc: "为什么二创弗洛洛脸越画越圆？网友扒出 2.7 剧情与共鸣解放仰角下弗洛洛本来就自带圆润包子脸，越看越糯！",
+      sourceUrl: "https://www.ptt.cc/bbs/C_Chat/M.1788314522.A.94D.html"
+    }
   ],
 
   timeline: [
@@ -35,13 +87,125 @@ window.FN_DATA = {
     },
     {
       date: "2026 至今",
-      badge: "生态繁荣",
-      title: "《糯传》与表情包仓鼠库持续更新",
-      desc: "衍生出《弗糯糯一日观察日记》《糯传》《漂泊公寓》等连载二创，以及呜哇小站、潮池等社区整理的上百张动静捏捏表情包。"
+      badge: "肥糯糯大爆发",
+      title: "「毛绒大肚肥糯糯」与单元剧席卷全网",
+      desc: "从圆脸梗一路进化成圆滚滚、露肚皮的毛绒「肥糯糯 / 胖弗」，衍生出《糯糯日常单元剧》24 集、《肥王争霸赛》《胡闹摆摊》《肥糯吃播》《菲比糯糯的世界杯》及实体胖弗玩偶！"
     }
   ],
 
   videos: [
+    {
+      id: "v-fat-history",
+      bvid: "BV1ZHpg67EcA",
+      platform: "bilibili",
+      title: "火爆全网的菲比啾比弗糯糯诞生史！从手搓到AI的共创奇迹【游戏人物志#4】",
+      author: "游戏人物志（37.2万播放）",
+      date: "2026-10-10",
+      category: "肥糯糯专区",
+      featured: true,
+      cover: "assets/fat/fat_phoebe_plush.webp",
+      url: "https://www.bilibili.com/video/BV1ZHpg67EcA/",
+      desc: "一次性看懂「弗糯糯 / 肥糯糯」和菲比啾比如何从手搓表情包一路演化成全网顶流二创奇迹！"
+    },
+    {
+      id: "v-fat-belly-q",
+      bvid: "BV1mJum6TEXt",
+      platform: "bilibili",
+      title: "糯糯你的小肚子太q弹了",
+      author: "B站肥糯糯二创",
+      date: "2026-08-09",
+      category: "肥糯糯专区",
+      featured: true,
+      cover: "assets/fat/fat_belly_plush.webp",
+      url: "https://www.bilibili.com/video/BV1mJum6TEXt/",
+      desc: "胖嘟嘟肥糯糯名场面！软萌 Q 弹的小肚子让人根本停不下 rua 的手。"
+    },
+    {
+      id: "v-fat-cotton",
+      bvid: "BV1KTMH64E3w",
+      platform: "bilibili",
+      title: "《糯糯日常单元剧》第一集：没人买糯糯的棉花糖（24集肥糯连载）",
+      author: "原创肥糯糯UP（49.3万播放）",
+      date: "2026-07-09",
+      category: "肥糯糯专区",
+      featured: true,
+      cover: "assets/fat/fat_dino_plush.webp",
+      url: "https://www.bilibili.com/video/BV1KTMH64E3w/",
+      desc: "超火 24 集肥糯糯连续剧合集入口！内含《糯糯发福了》《肥王争霸赛》《肥糯吃播》《给肥糯买衣服》《肥糯学游泳》。"
+    },
+    {
+      id: "v-fat-worldcup",
+      bvid: "BV1A4JF6WE3N",
+      platform: "bilibili",
+      title: "菲比糯糯的世界杯！训练篇！（165.9万播放神作）",
+      author: "牛肝er / Sans_AI",
+      date: "2026-06-14",
+      category: "肥糯糯专区",
+      featured: true,
+      cover: "assets/fat/fat_cake_trio.webp",
+      url: "https://www.bilibili.com/video/BV1A4JF6WE3N/",
+      desc: "B 站 165.9 万播放爆款系列！圆滚滚菲比和肥糯糯组队备战世界杯，燃尽又爆笑。"
+    },
+    {
+      id: "v-fat-pancake",
+      bvid: "BV1CmkszvEEe",
+      platform: "bilibili",
+      title: "肥糯糯做煎饼你给我做好的啊！！#胡闹摆摊2",
+      author: "胡闹摊贩系列（29.7万播放）",
+      date: "2026-12-05",
+      category: "肥糯糯专区",
+      cover: "assets/fat/fat_belly_plush.webp",
+      url: "https://www.bilibili.com/video/BV1CmkszvEEe/",
+      desc: "肥糯糯支棱起来摆摊做煎饼！还有同系列《肥糯糯卖果汁》，魔性又解压。"
+    },
+    {
+      id: "v-fat-friedrice",
+      bvid: "BV1MyCWzkE4K",
+      platform: "bilibili",
+      title: "臭糯糯做炒饭给我做好的呀！！！！#胡闹摆摊 05",
+      author: "胡闹摊贩系列（9.3万播放）",
+      date: "2026-12-12",
+      category: "肥糯糯专区",
+      cover: "assets/fat/fat_dino_plush.webp",
+      url: "https://www.bilibili.com/video/BV1MyCWzkE4K/",
+      desc: "肥糯糯：把你们的硬币交上来！！#胡闹摆摊 最新人气高能炒饭篇。"
+    },
+    {
+      id: "v-fat-plush-unbox",
+      bvid: "BV1w4bx6QEMU",
+      platform: "bilibili",
+      title: "【毛绒玩偶】糯糯~糯糯糯~弗糯糯（胖弗）实体玩偶开箱",
+      author: "B站玩偶开箱UP",
+      date: "2026-09-07",
+      category: "肥糯糯专区",
+      cover: "assets/fat/fat_phoebe_plush.webp",
+      url: "https://www.bilibili.com/video/BV1w4bx6QEMU/",
+      desc: "真·胖弗实体化！肚肚专门做了饱满填充，捏起来超有弹性的早期胖弗毛绒玩偶实拍开箱。"
+    },
+    {
+      id: "v-fat-spider",
+      bvid: "BV1mkso6TE9d",
+      platform: "bilibili",
+      title: "mj蜘蛛糯（《糯糯日常单元剧》第24集）",
+      author: "原创肥糯糯UP",
+      date: "2026-10-29",
+      category: "肥糯糯专区",
+      cover: "assets/fat/fat_five_legends.webp",
+      url: "https://www.bilibili.com/video/BV1mkso6TE9d/",
+      desc: "不戴围巾原创肥糯糯单元剧大结局整活，评论区与合集里满屏都是胖嘟嘟糯糯。"
+    },
+    {
+      id: "v-fat-nuonuo",
+      bvid: "BV1zbnm6nEEc",
+      platform: "bilibili",
+      title: "糯糯胖得起不来了（肥糯糯烤火/吃红薯/随便rua合集）",
+      author: "B站肥糯糯合集",
+      date: "2026-10-22",
+      category: "肥糯糯专区",
+      cover: "assets/fat/fat_belly_plush.webp",
+      url: "https://www.bilibili.com/video/BV1zbnm6nEEc/",
+      desc: "圆滚滚肥嘟嘟治愈系糯糯名场面！肥糯糯与肥八啾比、烤火、啃大红薯、随便 rua 的高甜短片。"
+    },
     {
       id: "v-origin-bili",
       bvid: "BV1iqNCzyEBz",
@@ -93,18 +257,6 @@ window.FN_DATA = {
       cover: "assets/stickers/official_chibi.webp",
       url: "https://www.bilibili.com/video/BV1d3sj6KEqY/",
       desc: "神秘鸣潮小剧场热门连载！记录软糯弗糯糯“跟老己对着干”“售卖衣服买零食”的爆笑生态日常。"
-    },
-    {
-      id: "v-fat-nuonuo",
-      bvid: "BV1zbnm6nEEc",
-      platform: "bilibili",
-      title: "糯糯胖得起不来了",
-      author: "B站二创合集",
-      date: "2026-10-22",
-      category: "软糯治愈",
-      cover: "assets/gallery/off_10_cubie.webp",
-      url: "https://www.bilibili.com/video/BV1zbnm6nEEc/",
-      desc: "圆滚滚肥嘟嘟治愈系糯糯系列！烤火、吃红薯、挂树上、随便 rua 的高甜短片。"
     },
     {
       id: "v-coax",
@@ -473,6 +625,69 @@ window.FN_DATA = {
 
   stickers: [
     {
+      id: "st-fat-01",
+      title: "露肚皮大肚毛绒肥糯糯",
+      tag: "肥糯糯动图",
+      type: "fat",
+      src: "assets/fat/fat_belly_plush.webp",
+      caption: "糯糯胖得起不来了！",
+      sourceUrl: "https://www.bilibili.com/video/BV1zbnm6nEEc/"
+    },
+    {
+      id: "st-fat-02",
+      title: "恐龙睡衣胖嘟嘟肥糯糯",
+      tag: "肥糯糯动图",
+      type: "fat",
+      src: "assets/fat/fat_dino_plush.webp",
+      caption: "小肚子超 Q 弹的恐龙肥糯",
+      sourceUrl: "https://www.bilibili.com/video/BV1mJum6TEXt/"
+    },
+    {
+      id: "st-fat-03",
+      title: "肥糯糯 × 菲比啾比毛绒贴贴",
+      tag: "肥糯糯动图",
+      type: "fat",
+      src: "assets/fat/fat_phoebe_plush.webp",
+      caption: "两只胖团子一起玩耍",
+      sourceUrl: "https://www.bilibili.com/video/BV1ZHpg67EcA/"
+    },
+    {
+      id: "st-fat-04",
+      title: "二创表情包五巨头（含圆脸糯糯）",
+      tag: "肥糯糯名梗",
+      type: "fat",
+      src: "assets/fat/fat_five_legends.webp",
+      caption: "你一定认识下面这五个！",
+      sourceUrl: "https://www.ptt.cc/bbs/C_Chat/M.1788314522.A.94D.html"
+    },
+    {
+      id: "st-fat-05",
+      title: "肥糯糯 & 菲比 & 小爱蛋糕派对",
+      tag: "肥糯糯二创",
+      type: "fat",
+      src: "assets/fat/fat_cake_trio.webp",
+      caption: "吃蛋糕胖三斤（牛肝er）",
+      sourceUrl: "https://www.bilibili.com/video/BV1A4JF6WE3N/"
+    },
+    {
+      id: "st-fat-06",
+      title: "官方圆脸名场面（2.7 剧情）",
+      tag: "圆脸考据",
+      type: "fat",
+      src: "assets/fat/fat_round_face_27.webp",
+      caption: "糯糯你瞧你脸圆的 w",
+      sourceUrl: "https://www.ptt.cc/bbs/C_Chat/M.1788314522.A.94D.html"
+    },
+    {
+      id: "st-fat-07",
+      title: "战斗演出俯视圆脸名场面",
+      tag: "圆脸考据",
+      type: "fat",
+      src: "assets/fat/fat_round_face_pv.webp",
+      caption: "死亡俯视角度＝自带圆脸",
+      sourceUrl: "https://www.ptt.cc/bbs/C_Chat/M.1788314522.A.94D.html"
+    },
+    {
       id: "st-01",
       title: "海豹拍手 · 软糯糯",
       tag: "官方动图 GIF",
@@ -657,6 +872,20 @@ window.FN_DATA = {
       badge: "玩家自绘",
       desc: "包含 Pandora.K 等玩家自绘 Q 版弗洛洛表情包与社区搬运合集，自取自用超方便。",
       url: "https://www.taptap.cn/moment/702218824501431729"
+    },
+    {
+      name: "B站一键检索 · 「肥糯糯」胖弗最新视频",
+      category: "实时追踪",
+      badge: "肥糯糯直达",
+      desc: "直达 B 站实时刷最新的肥糯糯毛绒玩偶、胡闹摆摊、肥王争霸赛、肥糯吃播与菲比联动视频。",
+      url: "https://search.bilibili.com/all?keyword=%E8%82%A5%E7%B3%AF%E7%B3%AF"
+    },
+    {
+      name: "PTT C_Chat 热议 · 《为什么弗洛洛的二创脸都很宽？》",
+      category: "百科考据",
+      badge: "圆脸考据",
+      desc: "玩家集结考据弗洛洛从高冷立绘一路演变成宽脸/圆脸「肥糯糯」的全过程，附海量名梗图。",
+      url: "https://www.ptt.cc/bbs/C_Chat/M.1788314522.A.94D.html"
     },
     {
       name: "B站一键检索 · 「弗糯糯」最新热门视频",
