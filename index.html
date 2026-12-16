@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="mochi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <title>弗糯糯全收集站 · FuNuoNuo Archive | 鸣潮弗洛洛视频·同人·表情包大全</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Noto+Sans+SC:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <img class="brand-avatar" src="assets/stickers/sticker_01_seal.gif" alt="弗糯糯头像" />
+        <span>
+          <span class="brand-title">弗糯糯全收集站</span>
+          <span class="brand-sub">FUNUONUO ARCHIVE · 鸣潮二创博物馆</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#origin">梗起源</a>
+        <a href="#videos">视频精选</a>
+        <a href="#gallery">同人画廊</a>
+        <a href="#stickers">表情包库</a>
+        <a href="#portals">全网宝库</a>
+        <a href="#submit">投稿收藏</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openFavBtn" type="button" title="查看我的收藏夹">
+          ♥ 收藏 <span class="badge-count" id="favCountBadge">0</span>
+        </button>
+        <button class="icon-btn" id="themeToggleBtn" type="button" title="切换软糯白昼 / 彼岸夜曲主题">
+          🌙 彼岸夜曲
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-bg-art" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">🌺 鸣潮 · 弗洛洛 (Phrolova) 二创全收录</span>
+        <h1>欢迎来到 <span class="accent">弗糯糯</span> 全网收集馆</h1>
+        <p class="hero-lead">
+          从赤鬼老师《反转世界》00:56 诞生的魔性软糯小团子，到 B 站高燃手书、3D 动画、同人画师美图与全网动静表情包——这里是一站式追更、直看、下载、自制配字的<strong>弗糯糯专属圣地</strong>。
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="btn btn-primary" href="#videos">🎬 刷全网精选视频</a>
+          <a class="btn btn-soft" href="#stickers">😂 拿表情包 &amp; 配字器</a>
+          <button class="btn btn-rua" id="ruaHeroBtn" type="button">
+            ✨ Rua 一下糯糯 (<span id="ruaCount">0</span>)
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-num" id="statVideos">20+</div>
+            <div class="stat-label">精选 B站 / YT 视频</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="statArts">20</div>
+            <div class="stat-label">高清同人 &amp; 官方画作</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="statStickers">11</div>
+            <div class="stat-label">本地动图 &amp; Q版表情</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" id="statPortals">14</div>
+            <div class="stat-label">全网表情/图库传送门</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img id="heroSprite" class="hero-sprite" src="assets/hero/phrolova_sprite.png" alt="弗洛洛立绘" />
+          <div class="float-sticker top-left" id="floatSticker1" title="点我换一句糯糯语录">
+            <img src="assets/stickers/sticker_04_dance.gif" alt="弗洛洛转圈动图" />
+          </div>
+          <div class="float-sticker bottom-right" id="floatSticker2" title="点我投喂糯糯">
+            <img src="assets/stickers/sticker_03_food.gif" alt="弗洛洛干饭动图" />
+          </div>
+          <div class="quote-bubble">
+            <span>💬</span>
+            <span id="heroQuoteText">糯糯来咯！(・∀・) 彼岸花今天也要软软糯糯~</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Origin & Lore -->
+  <section class="section" id="origin">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">ORIGIN &amp; LORE · 梗百科考据</span>
+          <h2 class="section-title">什么是「弗糯糯」？</h2>
+          <p class="section-desc">表面是残星会神秘冷艳的指挥家弗洛洛，内心与二创世界里却是圆滚滚、爱吃蜜饼、常和菲比啾比贴贴的软糯小团子。</p>
+        </div>
+      </div>
+
+      <div class="origin-grid">
+        <article class="origin-feature">
+          <div class="origin-thumb-wrap" id="originPlayTrigger" style="cursor:pointer;">
+            <img src="assets/videos/origin_akaoni.jpg" alt="赤鬼 反转世界 弗糯糯起源" />
+            <span class="origin-play-badge">▶ 起源名场面 · 00:56 右下角</span>
+          </div>
+          <div class="origin-body">
+            <div>
+              <h3>赤鬼 akaoni《反转世界》（逆転世界）</h3>
+              <p>
+                据鸣潮百科（灰机 Wiki）记载，「弗糯糯」出自赤鬼老师于 2025 年 6 月 20 日发布的二创动画《反转世界》。因 00:56 处出现的 Q 版形象魔性软萌，叠加 2.5 主线揭示的温柔内心，网友遂将“弗洛洛”谐音爱称为<strong>“弗糯糯”</strong>（又称糯糯、弗宝）。
+              </p>
+            </div>
+            <div class="profile-pills">
+              <span class="pill">原名：<strong>弗洛洛 Phrolova</strong></span>
+              <span class="pill">阵营：<strong>残星会</strong></span>
+              <span class="pill">象征：<strong>彼岸花 · 小提琴</strong></span>
+              <span class="pill">表情包宿敌/闺蜜：<strong>菲比啾比</strong></span>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <button class="btn btn-primary" type="button" id="watchOriginBtn">▶ 站内播放 B站 4K 中字</button>
+              <a class="btn btn-soft" href="https://www.youtube.com/watch?v=sQxr298C9FU" target="_blank" rel="noopener">YouTube 原版 ↗</a>
+              <a class="btn btn-soft" href="https://wuwa.huijiwiki.com/wiki/%E6%A2%97/%E5%BC%97%E7%B3%AF%E7%B3%AF" target="_blank" rel="noopener">灰机 Wiki 词条 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="timeline-list" id="timelineList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Videos -->
+  <section class="section section-alt" id="videos">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">VIDEO ARCHIVE · 全网视频精选馆</span>
+          <h2 class="section-title">🎬 B站 / YouTube 弗糯糯热门视频全收集</h2>
+          <p class="section-desc">收录起源圣地、官方先约电台、玖梦《观察日记》、3D/MMD 动画、菲比联动与表情包合集，支持站内弹窗直看与一键跳原站。</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-tabs" id="videoFilters"></div>
+        <div class="search-box">
+          <span class="search-ico">🔍</span>
+          <input type="search" id="videoSearch" placeholder="搜索视频标题、UP主、BV号..." />
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid"></div>
+    </div>
+  </section>
+
+  <!-- Section 3: Fanart & Official Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">FANART &amp; OFFICIAL GALLERY · 同人与官方画廊</span>
+          <h2 class="section-title">🎨 画师二创插画 · 官方壁纸 · 四格漫画</h2>
+          <p class="section-desc">点击任意画作可打开高清灯箱（支持键盘 ← / → 翻页）、查看画师署名、跳转原出处或直接下载收藏。</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-tabs" id="artFilters"></div>
+        <div class="search-box">
+          <span class="search-ico">🎨</span>
+          <input type="search" id="artSearch" placeholder="搜索画师、风格标签（如小提琴、白裙）..." />
+        </div>
+      </div>
+
+      <div class="gallery-masonry" id="artGrid"></div>
+    </div>
+  </section>
+
+  <!-- Section 4: Sticker Vault + Meme Maker -->
+  <section class="section section-alt" id="stickers">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">STICKER VAULT &amp; MEME STUDIO · 表情包仓鼠库</span>
+          <h2 class="section-title">😂 动图表情包 · Q版二创 · 自制配字器</h2>
+          <p class="section-desc">包含鸣潮官方 4 枚无水印动态 GIF 表情、Q 版软糯图与菲比啾比联动图，全部支持一键保存，还能现场配字生成你的专属弗糯糯表情包！</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-tabs" id="stickerFilters"></div>
+      </div>
+
+      <div class="sticker-grid" id="stickerGrid"></div>
+
+      <!-- Interactive Meme Caption Maker -->
+      <div class="meme-studio" id="memeStudio">
+        <div class="meme-preview-wrap">
+          <canvas id="memeCanvas" width="600" height="600"></canvas>
+          <span style="font-size:0.78rem; color:var(--text-faint);">实时预览 · 导出 600×600 高清 PNG</span>
+        </div>
+
+        <div class="meme-controls">
+          <div>
+            <span class="section-kicker">INTERACTIVE TOOL · 现场造梗</span>
+            <h3>🛠️ 弗糯糯表情包配字生成器</h3>
+          </div>
+
+          <div class="field">
+            <label for="memeBgSelect">选择底图（可点上方任意表情“去配字”直接带入）</label>
+            <select id="memeBgSelect"></select>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="memeTopText">顶部配字</label>
+              <input id="memeTopText" type="text" value="弗糯糯出击！" maxlength="24" />
+            </div>
+            <div class="field">
+              <label for="memeBottomText">底部配字</label>
+              <input id="memeBottomText" type="text" value="快给我做蜜饼" maxlength="24" />
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="memeColor">文字颜色</label>
+              <select id="memeColor">
+                <option value="#ffffff">经典白字黑描边</option>
+                <option value="#ffe66d">爆梗亮黄黑描边</option>
+                <option value="#ff8ea5">软糯樱粉深红边</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="memeSize">字体大小</label>
+              <input id="memeSize" type="range" min="30" max="76" value="54" />
+            </div>
+          </div>
+
+          <div>
+            <span style="font-size:0.78rem; color:var(--text-muted); display:block; margin-bottom:6px;">一键套用经典热梗文案：</span>
+            <div class="preset-row" id="memePresets"></div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:4px;">
+            <button class="btn btn-primary" id="downloadMemeBtn" type="button">⬇ 下载高清表情包 PNG</button>
+            <button class="btn btn-soft" id="randomMemeBtn" type="button">🎲 随机整一个活</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: External Portals Directory -->
+  <section class="section" id="portals">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">WEB DIRECTORY · 全网宝藏传送门</span>
+          <h2 class="section-title">🧭 全网弗糯糯 / 弗洛洛资源导航</h2>
+          <p class="section-desc">收录通过 Exa 发掘的全网优质二创站、百张表情包仓鼠库、百科画廊与 B 站 / Pixiv 实时检索直达入口。</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="filter-tabs" id="portalFilters"></div>
+      </div>
+
+      <div class="portal-grid" id="portalGrid"></div>
+    </div>
+  </section>
+
+  <!-- Section 6: Personal Submission & Local Collection -->
+  <section class="section section-alt" id="submit">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">EXPAND YOUR ARCHIVE · 私人扩容库</span>
+          <h2 class="section-title">➕ 继续收录你发现的新糯糯！</h2>
+          <p class="section-desc">刷到新的 B 站弗糯糯视频、画师美图或表情包链接？直接添进这里，自动保存在本地浏览器并立刻加入页面展示。</p>
+        </div>
+      </div>
+
+      <div class="submit-panel">
+        <form id="customSubmitForm" style="display:grid; gap:13px;">
+          <h3 style="margin:0; font-size:1.15rem;">新增一条弗糯糯收录</h3>
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="subType">收录类型</label>
+              <select id="subType">
+                <option value="video">🎬 视频链接（支持 B站 BV 号）</option>
+                <option value="art">🎨 画作 / 图片链接</option>
+                <option value="portal">🧭 网页 / 表情包站</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="subAuthor">作者 / 来源（选填）</label>
+              <input id="subAuthor" type="text" placeholder="如：玖梦sky丶 / 画师名" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="subTitle">标题 *</label>
+            <input id="subTitle" type="text" required placeholder="如：弗糯糯最新可爱手书" />
+          </div>
+
+          <div class="field">
+            <label for="subUrl">链接或 BV 号 *</label>
+            <input id="subUrl" type="text" required placeholder="https://www.bilibili.com/video/BV... 或图片直链" />
+          </div>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button class="btn btn-primary" type="submit">✨ 立即加入收集站</button>
+            <button class="btn btn-soft" type="button" id="exportDataBtn">📦 导出我的收藏 JSON</button>
+          </div>
+        </form>
+
+        <div>
+          <h3 style="margin:0 0 12px; font-size:1.15rem;">我手动补充的收录 (<span id="customCount">0</span>)</h3>
+          <div class="custom-list" id="customList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p style="margin:0 0 6px;">
+        <strong>弗糯糯全收集站 · FuNuoNuo Archive</strong> — 为所有喜爱鸣潮弗洛洛 &amp; 弗糯糯的漂泊者打造的非官方二创整理馆
+      </p>
+      <p style="margin:0; font-size:0.78rem; color:var(--text-faint);">
+        《鸣潮》角色设定与官方素材版权归库洛游戏 (Kuro Games) 所有；所有二创视频、插画及表情包版权归对应原作者所有，每项均已标注来源与原站链接。
+      </p>
+    </div>
+  </footer>
+
+  <!-- Video Player Modal -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="videoModalTitle">视频播放</h3>
+        <button class="close-btn" id="closeVideoModal" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div id="videoPlayerWrap"></div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-top:14px;">
+        <span id="videoModalMeta" style="font-size:0.84rem; color:var(--text-muted);"></span>
+        <div style="display:flex; gap:8px;">
+          <a id="videoModalExtLink" class="btn btn-primary" href="#" target="_blank" rel="noopener" style="padding:8px 16px; font-size:0.84rem;">前往原站观看 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Art Lightbox Modal -->
+  <div class="modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="lightboxTitle">画作预览</h3>
+        <button class="close-btn" id="closeLightbox" type="button" aria-label="关闭">✕</button>
+      </div>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-top:14px;">
+        <div>
+          <div id="lightboxArtist" style="font-weight:700; font-size:0.92rem;"></div>
+          <div id="lightboxTags" class="tag-row" style="margin:6px 0 0;"></div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-soft" id="lbPrevBtn" type="button" style="padding:8px 14px;">← 上一张</button>
+          <button class="btn btn-soft" id="lbNextBtn" type="button" style="padding:8px 14px;">下一张 →</button>
+          <a id="lbDownloadBtn" class="btn btn-soft" download style="padding:8px 14px;">⬇ 下载原图</a>
+          <a id="lbSourceBtn" class="btn btn-primary" href="#" target="_blank" rel="noopener" style="padding:8px 14px;">出处链接 ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Favorites Drawer Modal -->
+  <div class="modal" id="favModal" role="dialog" aria-modal="true" aria-labelledby="favModalTitle">
+    <div class="modal-box" style="width:min(680px, 100%);">
+      <div class="modal-head">
+        <h3 id="favModalTitle">♥ 我的弗糯糯收藏夹</h3>
+        <button class="close-btn" id="closeFavModal" type="button" aria-label="关闭">✕</button>
+      </div>
+      <div id="favModalBody" class="custom-list" style="max-height:60vh;"></div>
+    </div>
+  </div>
+
+  <!-- Floating Corner Mascot -->
+  <div class="corner-mascot">
+    <div class="mascot-toast" id="mascotToast">点我 Rua 一下糯糯~</div>
+    <button class="mascot-btn" id="mascotBtn" type="button" title="点击互动 · 听一句弗糯糯语录">
+      <img src="assets/stickers/sticker_01_seal.gif" alt="弗糯糯看板娘" />
+    </button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
